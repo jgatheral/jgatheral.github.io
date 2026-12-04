@@ -28,14 +28,17 @@ permalink: /talks/
 - [Diamond trees and the forest expansion](/assets/slides/DiamondsBBQ2021Corrected.pdf) (Bloomberg NY, January 2021)
   
 
-- [Three models of market impact](/assets/slides/Chicago2016OptimalExecution.pdf) (Chicago, May 2016)
-
-
-
 - [Rough volatility: An overview](/assets/slides/RoughVolatilityWintonLSE2017.pdf) (LSE London, April 2017)
   <span style="float:right;">
   <a href="https://www.youtube.com/watch?v=gW073Tnx7CE"> YouTube ▶</a>
   </span>
+
+
+
+
+- [Three models of market impact](/assets/slides/Chicago2016OptimalExecution.pdf) (Chicago, May 2016)
+
+
 
 
 
