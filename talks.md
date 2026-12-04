@@ -21,6 +21,8 @@ permalink: /talks/
 ## Selected Lectures
 
 
+- [Pricing in aﬃne forward variance models](/assets/slides/AFVPricingSIAM2023.pdf) (SIAM, Philadelphia, June 2023) 
+
 - [The Complex Dynamics of Financial Prices](/assets/slides/ComplexDynamics2021.pdf) (Collège de France, April 2021) <span style="float:right;">
   <a href="https://www.youtube.com/watch?v=F80eyEWdReg"> YouTube ▶</a>
   </span>
