@@ -6,7 +6,7 @@ permalink: /talks/
 
 ## Recent Lectures
 
-- [Magic strikes](/assets/slides/QRH_SSR_Tandon_2026.pdf) (Bocconi, Milano, November 2026)
+- [Magic strikes](/assets/slides/MagicStrikesBocconi2026.pdf) (Università Bocconi, Milano, November 2026)
 
 - [Quadratic Rough Heston: SPX, VIX and the SSR](/assets/slides/QRH_SSR_Tandon_2026.pdf) (NYU Tandon, February 2026)
 
